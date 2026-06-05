@@ -6,8 +6,9 @@ export const GET_NEWS = gql`
       id
       title
       summary
-      body
+      publishDate
       url
+      thumbnailUrl
     }
   }
 `;

@@ -27,8 +27,19 @@ type MenuItem {
   url: String!
 }
 
+type NewsItem {
+  id: ID!
+  title: String!
+  summary: String
+  url: String
+  publishDate: String
+  thumbnailUrl: String
+}
+
 type Query {
   page(slug: String!): Page
   menu: [MenuItem!]!
-  news: [NewsPage!]!
+
+  news: [NewsItem!]!
+  newsItem(id: ID!): NewsItem
 }
